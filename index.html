@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه اکسسوری دخترانه</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        :root {
+            --bg-pink: #ffe6f2; /* صورتی خیلی ملایم */
+            --card-white: #ffffff;
+            --accent-pink: #df3a8d; /* صورتی پررنگ */
+            --text-dark: #ce46b8;
+            --cat-icon: "✨";
+        }
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-pink);
+            color: var(--text-dark);
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 100 100"><text x="50" y="50" font-size="20">🌸</text></svg>');
+            background-repeat: repeat;
+            background-size: 100px;
+        }
+
+        header {
+            background-color: var(--card-white);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.1);
+            border-bottom: 3px solid var(--accent-pink);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--accent-pink);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 15px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-pink);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #fff0f5, #ffe6f2);
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "🎈";
+            position: absolute;
+            font-size: 100px;
+            opacity: 0.1;
+            top: 20px;
+            left: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: "🎈";
+            position: absolute;
+            font-size: 120px;
+            opacity: 0.1;
+            bottom: 20px;
+            right: 20px;
+            animation: float 4s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: var(--accent-pink);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 0px #fff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn-pink {
+            background-color: var(--accent-pink);
+            color: #fff;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: inline-block;
+        }
+
+        .btn-pink:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.6);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 48px;
+            font-weight: 900;
+            color: var(--accent-pink);
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+.section-title::after {
+            content: "🎀";
+            display: block;
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: var(--card-white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(255, 105, 180, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            border: 2px solid #fff0f5;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+            border-color: var(--accent-pink);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            background-color: #fff0f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: var(--accent-pink);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-name {
+            font-size: 18px;
+            color: #444;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .product-price {
+            color: var(--accent-pink);
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: var(--card-white);
+            color: #888;
+            font-size: 14px;
+            border-top: 3px solid var(--accent-pink);
+            margin-top: 60px;
+        }
+
+        footer::before {
+            content: "🎁";
+            display: block;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">  pinky </div>
+        <nav>
+            <ul>
+                <li><a href="#">خانه</a></li>
+                <li><a href="#">گردنبند</a></li>
+                <li><a href="#">دستبند</a></li>
+                <li><a href="#">تماس</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>دنیای جادویی اکسسوری ها</h1>
+        <p>زیباترین اکسسوری‌های صورتی و سفید برای دخترهای قشنگ</p>
+        <a href="#" class="btn-pink">مشاهده محصولات 🛒</a>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">جدیدترین‌ها</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img">♥</div>
+                <div class="product-info">
+                    <div class="product-name">گردنبند صورتی</div>
+                    <div class="product-price">۱۸۰,۰۰۰ تومان</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">♥</div>
+                <div class="product-info">
+                    <div class="product-name">دستبند مهره‌ای </div>
+                    <div class="product-price">۱۲۰,۰۰۰ تومان</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">♥</div>
+                <div class="product-info">
+                    <div class="product-name">ست ماه تولد</div>
+                    <div class="product-price">۹۵,۰۰۰ تومان</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">♥</div>
+                <div class="product-info">
+                    <div class="product-name">باکس صورتی</div>
+                    <div class="product-price">۱۵۰,۰۰۰ تومان</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 1405 فروشگاه اکسسوری  صورتی. تمامی حقوق محفوظ است. 💖
+    </footer>
+</body>
+</html>
