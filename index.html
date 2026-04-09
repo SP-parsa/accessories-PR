@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>فروشگاه اکسسوری دخترانه</title>
-    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet"
+        type="text/css" />
     <style>
         :root {
-            --bg-pink: #ffe6f2; /* صورتی خیلی ملایم */
+            --bg-pink: #f0acc5;
+            /* صورتی خیلی ملایم */
             --card-white: #ffffff;
-            --accent-pink: #df3a8d; /* صورتی پررنگ */
+            --accent-pink: #df3a8d;
+            /* صورتی پررنگ */
             --text-dark: #ce46b8;
             --cat-icon: "✨";
         }
@@ -20,9 +24,10 @@
             padding: 0;
             background-color: var(--bg-pink);
             color: var(--text-dark);
-            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 100 100"><text x="50" y="50" font-size="20">🌸</text></svg>');
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 100 100"><text x="50" y="50" font-size="20"></text></svg>');
             background-repeat: repeat;
             background-size: 100px;
+            direction: ltr;
         }
 
         header {
@@ -64,7 +69,7 @@
         }
 
         .hero {
-            background: linear-gradient(135deg, #fff0f5, #ffe6f2);
+            background: linear-gradient(180deg, #fff0f5, #f495bf, #f1b1cd, #f55fa2);
             padding: 80px 20px;
             text-align: center;
             position: relative;
@@ -92,8 +97,15 @@
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
         }
 
         .hero h1 {
@@ -141,7 +153,7 @@
             position: relative;
         }
 
-.section-title::after {
+        .section-title::after {
             content: "🎀";
             display: block;
             font-size: 20px;
@@ -171,8 +183,8 @@
         }
 
         .product-img {
-            width: 100%;
-            height: 200px;
+            width: 99%;
+            height: 270px;
             background-color: #fff0f5;
             display: flex;
             align-items: center;
@@ -202,7 +214,7 @@
             text-align: center;
             padding: 40px;
             background-color: var(--card-white);
-            color: #888;
+            color: #d746b8;
             font-size: 14px;
             border-top: 3px solid var(--accent-pink);
             margin-top: 60px;
@@ -216,9 +228,10 @@
         }
     </style>
 </head>
+
 <body>
     <header>
-        <div class="logo">  pinky </div>
+        <div class="logo"> pinky </div>
         <nav>
             <ul>
                 <li><a href="#">خانه</a></li>
@@ -239,28 +252,36 @@
         <h2 class="section-title">جدیدترین‌ها</h2>
         <div class="product-grid">
             <div class="product-card">
-                <div class="product-img">♥</div>
+                <div class="product-img">
+                    <img src="img/box_pink,parvani.jpg" alt="">
+                </div>
                 <div class="product-info">
-                    <div class="product-name">گردنبند صورتی</div>
+                    <div class="product-name">ست اکسسوری پروانه ای صورتی باکسی</div>
                     <div class="product-price">۱۸۰,۰۰۰ تومان</div>
                 </div>
             </div>
             <div class="product-card">
-                <div class="product-img">♥</div>
+                <div class="product-img">
+                    <img src="img/box_dastband,saat.jpg" style="width:99%;height:276px;" alt="">
+                </div>
                 <div class="product-info">
-                    <div class="product-name">دستبند مهره‌ای </div>
+                    <div class="product-name">ست کامل اکسسوری نقره قلبی صورتی</div>
                     <div class="product-price">۱۲۰,۰۰۰ تومان</div>
                 </div>
             </div>
             <div class="product-card">
-                <div class="product-img">♥</div>
+                <div class="product-img">
+                    <img src="img/box_pink,parvani.jpg" alt="">
+                </div>
                 <div class="product-info">
-                    <div class="product-name">ست ماه تولد</div>
+                    <div class="product-name">نیم ست قلبی </div>
                     <div class="product-price">۹۵,۰۰۰ تومان</div>
                 </div>
             </div>
             <div class="product-card">
-                <div class="product-img">♥</div>
+                <div class="product-img">
+                    <img src="img/box_pink,parvani.jpg" alt="">
+                </div>
                 <div class="product-info">
                     <div class="product-name">باکس صورتی</div>
                     <div class="product-price">۱۵۰,۰۰۰ تومان</div>
@@ -270,7 +291,8 @@
     </div>
 
     <footer>
-        © 1405 فروشگاه اکسسوری  صورتی. تمامی حقوق محفوظ است. 💖
+        © 1405 فروشگاه اکسسوری صورتی. تمامی حقوق محفوظ است. 💖
     </footer>
 </body>
+
 </html>
